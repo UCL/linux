@@ -12,7 +12,7 @@
 🕐 {{ start_time | date: "%H:%M" }}
 {% if event.duration.hours %}
 {% capture seconds %}{{ 3600 | times: event.duration.hours }}{% endcapture %}
-&ndash; {{ start_time | date: "%s" | plus: seconds | date: "%H:%M"}}
+&ndash; {{ start_time | date: "%s" | plus: seconds | ceil | date: "%H:%M"}}
   {% endif %}
 <br/>
 {% endif %}
