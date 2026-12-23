@@ -10,6 +10,16 @@
 #     hours: y 
 #   location: address
 #   location_url: https://www.openstreetmap.org/?mlat={{lat}}&mlon={{lon}}&zoom=16 # https://www.latlong.net/
+- title: "Reclaiming control of your messages from Big Tech with XMPP"
+  organiser: "Greater London Linux User Group & UCL's Linux User Group"
+  url: https://pretix.eu/ARC/lug-20270216-xmpp/
+  summary: Learn from Polarian about the XMPP protocol as a replacement to proprietary, centralised communications platforms provided by big tech companies
+  date: 2027-02-16
+  time: "18:00"
+  duration: # one, either day or hours (when smaller than a day)
+    hours: 1.5
+  location: 1-19 Torrington Place - Room G12
+  location_url: https://www.openstreetmap.org/?mlat=51.521890&mlon=-0.134949&zoom=16
 - title: "The Early Days of #Linux by Lars Wirzenius"
   organiser: "Greater London Linux User Group & UCL's Linux User Group"
   url: https://pretix.eu/ARC/lug-20261110-liw/
